@@ -1,37 +1,36 @@
-KATETE GIRLS SECONDARY SCHOOL WEBSITE — LEARNER PROJECT
-========================================================
-Files:
-- index.html: Home page
-- news.html: News page
-- gallery.html: Photo Gallery page
-- styles.css: responsive design and layout
-- assets/: school signboard photograph converted into a landscape logo, audio welcome clip, and short video clip (if generated)
+KATETE GIRLS SECONDARY SCHOOL WEBSITE — FIXED IMAGE PACKAGE
 
-HOW TO VIEW:
-1. Extract the ZIP file.
-2. Open index.html in a web browser.
-3. Use the Home / News / Photo Gallery menu to navigate.
+IMPORTANT: Upload ALL contents of this folder to the ROOT of your GitHub repository.
+Do not upload only the three HTML files. Do not put the whole folder inside another folder.
 
-IMPORTANT BEFORE OFFICIAL USE:
-- This is a demonstration website, not an official school publication.
-- Replace sample news with verified school notices.
-- Replace the school signboard photograph converted into a landscape logo with the school's authorised logo if available.
-- The Photo Gallery now includes three supplied photographs of the school buildings and grounds.
-- Obtain school approval and consent before publishing identifiable learner images or videos.
-- Check all content with a teacher/head teacher.
+The repository root must look like this:
+  index.html
+  news.html
+  gallery.html
+  styles.css
+  .nojekyll
+  README.txt
+  assets/
+    school-emblem.png
+    school-building-1.jpg
+    school-building-2.jpg
+    school-grounds-1.jpg
+    school-entrance-monument.jpg
+    school-location-road-sign.jpg
+    school-transport-bus.jpg
+    learners-computer-class-1.jpg
+    learners-computer-class-2.jpg
+    learners-computer-class-3.jpg
+    video-cover.png
+    welcome-message.wav
+    school-welcome.mp4
 
-PUBLISHING:
-The assignment suggests a free template tool such as Google Sites, Canva or WordPress.
-This ZIP is a ready-made HTML prototype. To submit a live public website, the learner must
-upload/recreate the content in an approved free hosting/template service and publish it
-using their own account. No live URL is claimed in this package.
+PUBLISH:
+1. Open your GitHub repository.
+2. Upload the files and the ENTIRE assets folder (including all files inside it).
+3. Ensure index.html, news.html, gallery.html and styles.css are directly in the repository root.
+4. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+5. Wait for the deployment to finish, then hard-refresh the website (Ctrl+F5).
 
-
-GALLERY UPDATE:
-Three learner-in-class / computer lesson photographs have been added under 'Learners in Class' on the Photo Gallery page.
-Before public publication, confirm school approval and obtain the required consent for identifiable learners shown in photographs.
-
-
-SCHOOL ACTIVITIES / CAMPUS UPDATE:
-Three photographs have been added to the Photo Gallery under 'School Activities': the approach road and school sign, the school bus, and the entrance signboard.
-Obtain school approval before publishing photographs that identify school property or people.
+Image paths are relative (assets/filename), which works with GitHub project Pages URLs.
+File and folder names are case-sensitive: do not rename or change capitalisation.
